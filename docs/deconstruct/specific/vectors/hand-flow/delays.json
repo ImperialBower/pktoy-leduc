@@ -1,8 +1,0 @@
-{
-  "epic": "DECON-05",
-  "behavior": "delays",
-  "data": [
-    { "what": "the opponent answers", "ms": 700, "status_before": "The opponent is thinking…", "status_1ms_early": "The opponent is thinking…", "status_after": "Opponent: Call. The public card is next." },
-    { "what": "the public card turns up", "ms": 500, "status_before": "Opponent: Call. The public card is next.", "status_1ms_early": "Opponent: Call. The public card is next.", "status_after": "The public card is J. Your turn." }
-  ]
-}

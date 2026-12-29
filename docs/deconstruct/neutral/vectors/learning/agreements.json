@@ -1,9 +1,0 @@
-{
-  "epic": "DECON-04",
-  "behavior": "agreements",
-  "data": {
-    "batches_of_3_0_and_7_equal_one_of_10": { "cfr": true, "cfr_plus": true },
-    "plus_learner_equals_trainer_after_25": true,
-    "unknown_method": { "refused": true, "message": "'magic' is not a way to learn" }
-  }
-}

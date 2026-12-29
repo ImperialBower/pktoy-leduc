@@ -1,5 +1,0 @@
-{
-  "epic": "DECON-05",
-  "behavior": "rules-panel",
-  "data": { "rules": ["The deck has six cards: two Jacks, two Queens and two Kings.", "Each player puts in 1 chip and gets one private card.", "There are two rounds of betting. A bet or a raise is 2 chips in round 1 and 4 chips in round 2.", "Each round allows at most 2 bets, raises included. P0 acts first in both rounds.", "One public card turns up between the rounds. Both players use it.", "If your card matches the public card, you have a pair. A pair wins. If nobody has a pair, the higher card wins. Equal cards split the pot."], "open_on_first_visit": true, "open_on_second_visit": false, "open_when_the_browser_keeps_nothing": true }
-}

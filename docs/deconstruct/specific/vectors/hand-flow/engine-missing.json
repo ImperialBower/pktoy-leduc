@@ -1,9 +1,0 @@
-{
-  "epic": "DECON-05",
-  "behavior": "engine-missing",
-  "data": {
-    "status_starts": "The page could not start",
-    "action_buttons": [],
-    "enabled": { "opponent": false, "btn-train": false, "btn-reset": false, "grid-public": false }
-  }
-}
